@@ -1,0 +1,8 @@
+opencv-python
+face-recognition
+dlib
+deepface
+customtkinter
+pandas
+matplotlib
+sqlalchemy
